@@ -102,7 +102,6 @@ Passion: Building futuristic digital experiences
 
 ---
 
-# 💫 Random Dev Meme
 
 <div align="center">
 
